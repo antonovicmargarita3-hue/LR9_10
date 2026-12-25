@@ -1,0 +1,29 @@
+[
+  {
+    "id": 1,
+    "name": "1-я мотострелковая рота",
+    "type": "Мотострелковая",
+    "personnelCount": 115,
+    "isCombatReady": true,
+    "formationDate": "2019-05-15",
+    "equipment": ["БМП-2", "АК-74М", "РПГ-7"]
+  },
+  {
+    "id": 2,
+    "name": "2-й танковый взвод",
+    "type": "Танковый",
+    "personnelCount": 32,
+    "isCombatReady": true,
+    "formationDate": "2020-02-10",
+    "equipment": ["Т-72Б3", "АК-12"]
+  },
+  {
+    "id": 3,
+    "name": "Разведывательная группа",
+    "type": "Разведка",
+    "personnelCount": 18,
+    "isCombatReady": false,
+    "formationDate": "2021-08-03",
+    "equipment": ["БПЛА", "радиостанции", "снайперские винтовки"]
+  }
+]
