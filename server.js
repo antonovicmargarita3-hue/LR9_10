@@ -1,10 +1,10 @@
-const { App, HttpError } = require('./app');
+const App = require('./app');
 const fs = require('fs');
 const path = require('path');
 
 const app = new App();
-const soldiersPath = path.join(__dirname, 'data', 'soldiers.json');
-const unitsPath    = path.join(__dirname, 'data', 'units.json');
+const soldiersPath = path.join(__dirname, 'soldiers.json');
+const unitsPath = path.join(__dirname, 'units.json');
 
 const readData  = (p) => JSON.parse(fs.readFileSync(p, 'utf-8'));
 const writeData = (p, data) => fs.writeFileSync(p, JSON.stringify(data, null, 2), 'utf-8');
