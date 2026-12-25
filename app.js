@@ -178,6 +178,7 @@ class App {
   }
 }
 
-module.exports = { App, HttpError };
-
 module.exports = App;
+module.exports.HttpError = HttpError;
+
+
